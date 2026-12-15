@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DigitalHub — ERP &amp; Digital Solutions</title>
+    <meta
+      name="description"
+      content="DigitalHub delivers ERP solutions, web development, branding and digital marketing for growing businesses."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- First screen: navbar, hero and services strip fill exactly one viewport. -->
+    <div id="home" class="first-screen">
+      <!-- Navigation bar -->
+      <header class="navbar">
+        <a href="#home" class="logo">DigitalHub</a>
+
+        <nav aria-label="Main" class="nav">
+          <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <a href="#contact" class="button">GET A QUOTE</a>
+      </header>
+
+      <!-- Hero: text on the left, photo on the right -->
+      <main class="hero">
+        <div class="hero-text">
+          <h1>
+            EMPOWERING YOUR SUCCESS WITH
+            <span class="highlight">DIGITAL EXPERTISE</span>
+          </h1>
+
+          <div class="hero-actions">
+            <a href="#services" class="button button-large">EXPLORE MORE →</a>
+            <a href="#services" class="text-link">VIEW ALL SERVICES</a>
+          </div>
+        </div>
+
+        <img
+          class="hero-image"
+          src="hero-client-meeting.jpg"
+          alt="A DigitalHub consultant discussing a project with two clients at an office table"
+          width="1536"
+          height="1024"
+          fetchpriority="high"
+        />
+      </main>
+
+      <!-- Services strip: the list appears twice so the loop has no gap.
+           The second copy is hidden from screen readers. -->
+      <section id="services" class="marquee" aria-label="Our services">
+        <div class="marquee-track">
+          <ul class="marquee-list">
+            <li>Content Marketing</li>
+            <li>Social Media Marketing</li>
+            <li>Search Engine Optimization</li>
+            <li>Web Development</li>
+            <li>ERP Solutions</li>
+            <li>Branding</li>
+            <li>UI/UX Design</li>
+            <li>Digital Strategy</li>
+          </ul>
+          <ul class="marquee-list" aria-hidden="true">
+            <li>Content Marketing</li>
+            <li>Social Media Marketing</li>
+            <li>Search Engine Optimization</li>
+            <li>Web Development</li>
+            <li>ERP Solutions</li>
+            <li>Branding</li>
+            <li>UI/UX Design</li>
+            <li>Digital Strategy</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
