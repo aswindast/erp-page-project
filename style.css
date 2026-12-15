@@ -259,3 +259,323 @@ h1 {
     max-height: 32rem;
   }
 }
+
+/* ---------- About Us Section ---------- */
+.about-section {
+  --about-bg: #fafaf6;
+  --about-navy: #171c29;
+  --about-lime: #c5ff35;
+  --about-muted: #525866;
+  --about-track: #e4e6df;
+  --about-divider: #e3e5de;
+
+  background: var(--about-bg);
+  color: var(--about-navy);
+  padding: var(--space-16) var(--space-4);
+}
+
+.about-container {
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+/* Left side: vertically stacked rounded images */
+.about-images {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.about-image-card {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  background: var(--about-track);
+  box-shadow: 0 10px 30px rgba(23, 28, 41, 0.06);
+}
+
+.about-image-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.about-image-card:hover img {
+  transform: scale(1.03);
+}
+
+/* Right side: label, heading, copy, skills, and CTA */
+.about-content {
+  min-width: 0;
+}
+
+.about-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin: 0 0 var(--space-4);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--about-navy);
+}
+
+/* Decorative double-pill icon matching the brand accent */
+.about-label-icon {
+  position: relative;
+  display: inline-block;
+  width: 1.5rem;
+  height: 0.875rem;
+}
+
+.about-label-icon::before,
+.about-label-icon::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 0.875rem;
+  height: 0.875rem;
+  border-radius: 9999px;
+}
+
+.about-label-icon::before {
+  left: 0;
+  background: var(--about-lime);
+}
+
+.about-label-icon::after {
+  right: 0;
+  background: #a5e61d;
+  opacity: 0.85;
+}
+
+.about-heading {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.about-highlight {
+  display: inline-block;
+  padding: 0.05em var(--space-2);
+  border-radius: 0.375rem;
+  background: var(--about-lime);
+}
+
+.about-description {
+  margin: var(--space-4) 0 var(--space-8);
+  max-width: 36rem;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--about-muted);
+}
+
+/* Skill progress bars */
+.about-skills {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.skill-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: 0.625rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.skill-track {
+  width: 100%;
+  height: 0.375rem;
+  border-radius: 9999px;
+  background: var(--about-track);
+}
+
+.skill-fill {
+  position: relative;
+  height: 100%;
+  border-radius: 9999px;
+  background: var(--about-navy);
+}
+
+.skill-fill::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -0.5rem;
+  width: 1rem;
+  height: 1rem;
+  border: 3px solid var(--about-lime);
+  border-radius: 50%;
+  background: var(--about-bg);
+  transform: translateY(-50%);
+  box-shadow: 0 2px 6px rgba(23, 28, 41, 0.14);
+  transition: transform 0.2s ease;
+}
+
+.skill-item:hover .skill-fill::after {
+  transform: translateY(-50%) scale(1.12);
+}
+
+.skill-fill-85 {
+  width: 85%;
+}
+
+.skill-fill-80 {
+  width: 80%;
+}
+
+.skill-fill-95 {
+  width: 95%;
+}
+
+/* Dark navy About Us button with lime-green arrow */
+.about-actions {
+  margin-top: var(--space-8);
+}
+
+.about-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.875rem var(--space-6);
+  border-radius: 9999px;
+  background: var(--about-navy);
+  color: var(--about-bg);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.about-button-arrow {
+  color: var(--about-lime);
+  font-size: 1.125rem;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.about-button:hover {
+  transform: translateY(-2px);
+  background: #232a3d;
+}
+
+.about-button:hover .about-button-arrow {
+  transform: translateX(4px);
+}
+
+/* Statistics row */
+.about-stats {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin-top: var(--space-16);
+  padding: var(--space-8);
+  border-radius: 1.25rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.75) 0%, #f1f2ec 100%);
+  border: 1px solid var(--about-divider);
+}
+
+.stat-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  transition: transform 0.2s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-2px);
+}
+
+.stat-dot {
+  flex-shrink: 0;
+  width: 0.625rem;
+  height: 0.625rem;
+  margin-top: 0.625rem;
+  border-radius: 50%;
+  background: var(--about-lime);
+}
+
+.stat-value {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--about-navy);
+}
+
+.stat-label {
+  margin: 0.25rem 0 0;
+  font-size: 0.9375rem;
+  color: var(--about-muted);
+}
+
+/* ---------- About Us Responsive Breakpoints ---------- */
+@media (min-width: 540px) {
+  .about-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 640px) {
+  .about-section {
+    padding: 5rem var(--space-8);
+  }
+
+  .about-heading {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr 1.05fr;
+    gap: var(--space-16);
+  }
+
+  .about-heading {
+    font-size: 2.75rem;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    padding: var(--space-8) var(--space-6);
+  }
+
+  .stat-item {
+    justify-content: center;
+    padding: 0 var(--space-6);
+  }
+
+  .stat-item:not(:last-child) {
+    border-right: 1px solid var(--about-divider);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-image-card img,
+  .skill-fill::after,
+  .about-button,
+  .about-button-arrow,
+  .stat-item {
+    transition: none;
+  }
+}
